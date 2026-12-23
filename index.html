@@ -42,7 +42,12 @@ nav{position:sticky;top:18px}
 #mobile{display:none}
 #panel{min-width:0}
 .tag{color:var(--green);font-weight:600;letter-spacing:.6px}
-#source{font-size:13px}
+#source,#share{font-size:13px}
+#share{font-weight:600;border:1px solid #c1d7cd;border-radius:8px;padding:4px 9px;background:#fff;color:var(--green)}
+#shareMsg{font-size:13px;color:var(--green);margin-top:8px;overflow-wrap:anywhere}
+#shareMsg:empty{display:none}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+@media(max-width:390px){.actions{gap:7px}#share,#source{font-size:12px}#share{padding:4px 6px}#tag{font-size:12px}}
 h1{font-family:"Songti SC","Noto Serif CJK SC",SimSun,serif;font-size:clamp(24px,2.25vw,34px);line-height:1.35;margin:13px 0 7px;letter-spacing:-.5px;text-wrap:balance}
 p,h2,h3{margin:0}
 h2{font-size:17px}
@@ -100,7 +105,7 @@ footer{border-top:1px solid var(--hair);padding:17px 0 32px}
 <label id="mobile">选择问题<select id="select"></select></label>
 <p class="note">先填一件具体的事。<br>把事实和猜测分开，写清我们正在做哪个决定。</p></nav>
 <section id="panel" aria-labelledby="question">
-<div class="line"><span class="tag" id="tag"></span><a id="source" target="_blank" rel="noopener">查看技能原文 ↗</a></div>
+<div class="line"><span class="tag" id="tag"></span><div class="actions"><a id="source" target="_blank" rel="noopener">技能原文 ↗</a><button type="button" id="share" hidden>复制场景链接</button></div></div><div id="shareMsg" role="status"></div>
 <h1 id="question"></h1><p id="lead"></p>
 <div class="line" id="inputHead"><h2 id="inputTitle">填写材料</h2><div class="controls"><button id="demo">填入虚构示例</button><button id="clear">清空</button></div></div>
 <div id="form"></div>
@@ -112,7 +117,7 @@ footer{border-top:1px solid var(--hair);padding:17px 0 32px}
 <textarea id="prompt" readonly aria-label="完整提示词" spellcheck="false"></textarea>
 <button id="copy"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></svg>复制完整提示词</button>
 <div id="feedback" role="status"></div></div>
-<div class="how"><strong>复制后，粘贴到常用的 AI 对话框</strong><p>不需要安装插件或上传文件。本页只在本地生成文字，粘贴并发送后，所选 AI 才会收到内容。</p><p>只用匿名材料。请勿输入真实姓名、手机号、个人薪资、公司机密或其他敏感信息。AI 只辅助分析，决定由负责人作出。</p></div>
+<div class="how"><strong>复制后，粘贴到常用的 AI 对话框</strong><p>无需下载。增员测算可在本页直接完成。本页只在本地生成文字，粘贴并发送后，所选 AI 才会收到内容。</p><p>只用匿名材料。请勿输入真实姓名、手机号、个人薪资、公司机密或其他敏感信息。AI 只辅助分析，决定由负责人作出。</p></div>
 </aside>
 </main>
 <footer><a id="home" href="README.md" rel="noopener" target="_blank">郭颂的 HR Skills</a> · 不愿多说 · 所有示例均为虚构。页面不保存输入，刷新或关闭后请重新填写。</footer>
@@ -226,6 +231,7 @@ function update(){
 }
 function render(i){
  active=i;
+ $('shareMsg').textContent='';
  const s=skills[i];
  $('select').value=String(i);
  skills.forEach((_,k)=>$('n'+k).setAttribute('aria-pressed',String(i===k)));
@@ -269,7 +275,18 @@ $('copy').onclick=async()=>{
  }
  $('feedback').textContent=copied?'已复制。请粘贴到 AI 对话框。':'已选中提示词。请按 ⌘C 或 Ctrl+C，手机请长按复制。';
 };
-if(online)$('home').href=project;
+if(online){
+ $('home').href=project;
+ $('share').hidden=false;
+ $('share').onclick=async()=>{
+  const key=skills[active].key;
+  const url='https://seth1989666.github.io/Guosong-HR-Skills/#'+key;
+  let message;
+  try{await navigator.clipboard.writeText(url);message='场景链接已复制，只包含示例，不含你的输入。'}
+  catch(e){message='请复制此链接，里面不含你的输入。 '+url}
+  if(skills[active].key===key)$('shareMsg').textContent=message;
+ };
+}
 render(fromHash());
 </script>
 </body>

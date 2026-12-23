@@ -1,5 +1,9 @@
 # 郭颂的 HR Skills
 
+**[打开在线体验页，直接使用 8 个场景 →](https://seth1989666.github.io/Guosong-HR-Skills/)**
+
+手机和电脑都能打开。选场景，改示例，复制提示词给常用 AI。增员测算在页面上实时出结果。
+
 **业务申请招两个人。两个人都招，公司能赚钱。你批几个？**
 
 我会先问一句，只招一个，能赚多少？
@@ -30,18 +34,22 @@
 
 | 你眼下在做哪个决定 | 交付物 | 方法与例子 |
 | --- | --- | --- |
-| 01　经理调走，谁能接手？ | 一轮真实授权和接班验证 | [人才培养](skills/hr-succession/SKILL.md) · [补发单](skills/hr-succession/example.md) |
-| 02　必须招个跟他一样的人吗？ | 招聘需求确认单、工作样题 | [招聘需求](skills/hr-hiring-brief/SKILL.md) · [新店开业](skills/hr-hiring-brief/example.md) |
-| 03　多招一个人，能多挣多少钱？ | 增员逐档测算、改判条件 | [增员决策](skills/hr-headcount/SKILL.md) · [新线路](skills/hr-headcount/example.md) |
-| 04　问题一大堆，先解决哪一个？ | 主因假设、对照试验、暂缓清单 | [组织诊断](skills/hr-org-diagnosis/SKILL.md) · [交期超时](skills/hr-org-diagnosis/example.md) |
-| 05　六个人签字，谁在做决定？ | 权责表、常规和例外路径 | [流程与授权](skills/hr-delegation/SKILL.md) · [门店维修](skills/hr-delegation/example.md) |
-| 06　团队多拿奖金，公司多赚了吗？ | 临界点测算、规则副作用和改法 | [激励方案审查](skills/hr-incentives/SKILL.md) · [最后 40 箱](skills/hr-incentives/example.md) |
-| 07　人均产量涨了，效率就高了吗？ | 同口径重算、成本与质量对照 | [人效分析](skills/hr-productivity/SKILL.md) · [外包工时](skills/hr-productivity/example.md) |
-| 08　这次经营会，要老板决定什么？ | 一页决策稿、60 秒口播、三条追问 | [经营汇报](skills/hr-decision-memo/SKILL.md) · [报价提速](skills/hr-decision-memo/example.md) |
+| [01　经理调走，谁能接手？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-succession) | 一轮真实授权和接班验证 | [人才培养](skills/hr-succession/SKILL.md) · [补发单](skills/hr-succession/example.md) |
+| [02　必须招个跟他一样的人吗？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-hiring-brief) | 招聘需求确认单、工作样题 | [招聘需求](skills/hr-hiring-brief/SKILL.md) · [新店开业](skills/hr-hiring-brief/example.md) |
+| [03　多招一个人，能多挣多少钱？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-headcount) | 增员逐档测算、改判条件 | [增员决策](skills/hr-headcount/SKILL.md) · [新线路](skills/hr-headcount/example.md) |
+| [04　问题一大堆，先解决哪一个？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-org-diagnosis) | 主因假设、对照试验、暂缓清单 | [组织诊断](skills/hr-org-diagnosis/SKILL.md) · [交期超时](skills/hr-org-diagnosis/example.md) |
+| [05　六个人签字，谁在做决定？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-delegation) | 权责表、常规和例外路径 | [流程与授权](skills/hr-delegation/SKILL.md) · [门店维修](skills/hr-delegation/example.md) |
+| [06　团队多拿奖金，公司多赚了吗？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-incentives) | 临界点测算、规则副作用和改法 | [激励方案审查](skills/hr-incentives/SKILL.md) · [最后 40 箱](skills/hr-incentives/example.md) |
+| [07　人均产量涨了，效率就高了吗？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-productivity) | 同口径重算、成本与质量对照 | [人效分析](skills/hr-productivity/SKILL.md) · [外包工时](skills/hr-productivity/example.md) |
+| [08　这次经营会，要老板决定什么？](https://seth1989666.github.io/Guosong-HR-Skills/#hr-decision-memo) | 一页决策稿、60 秒口播、三条追问 | [经营汇报](skills/hr-decision-memo/SKILL.md) · [报价提速](skills/hr-decision-memo/example.md) |
 
 ## 怎么用
 
-**直接使用。** 下载并解压完整工具包，双击 `index.html`。先选一个问题，把虚构示例换成匿名材料。增员计算可以直接看结果。要进一步分析，点「复制完整提示词」，粘贴到你常用的 AI 对话框。页面本身不调用大模型，填写的内容留在当前页面内。发给 AI 前请自行复核。
+**在线使用。** [打开体验页](https://seth1989666.github.io/Guosong-HR-Skills/)，也可以点上表中的问题直达场景。先选一个问题，把虚构示例换成匿名材料。增员计算可以直接看结果。要进一步分析，点「复制完整提示词」，粘贴到你常用的 AI 对话框。页面本身不调用大模型，填写的内容留在当前页面内。发给 AI 前请自行复核。
+
+**分享单个场景。** 选择一个问题，点「复制场景链接」。对方打开后看到的是虚构示例，链接不包含你的填写内容。
+
+**离线使用。** 下载完整工具包，解压后双击 `index.html`。
 
 **只看方法。** 打开上表中一项方法，把正文和你的问题一起发给 AI。附上一句“先指出我最可能错在哪里，再给建议和改判条件”。输入不完整时，先补最值得问的几个数。
 
